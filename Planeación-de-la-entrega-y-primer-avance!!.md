@@ -85,7 +85,7 @@ Estas son las operaciones que ofrece **NetMonitor Protocol**:
 
 Inicialmente se propone utilizar mensajes de texto con campos separados por el carácter **|**. La estructura general será:
 
-                                               $TIPO | ID | NODE_ID | DATOS$
+$<center> TIPO | ID | NODE_ID | DATOS </center>$
 
 Donde:
 
