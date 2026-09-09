@@ -41,12 +41,19 @@ El cliente tendrá una interfaz sencilla para visualizar el estado actual y cons
 
 Para el desarrollo de este protocolo de aplicación, los siguientes **protocolos son requeridos**:
 
-DNS: El cliente y los nodos utilizarán el nombre del servidor para establecer la comunicación, evitando direcciones IP codificadas en el código. 
+**DNS:** El cliente y los nodos utilizarán el nombre del servidor para establecer la comunicación, evitando direcciones IP codificadas en el código. 
  
-LDAP: Se utilizará un servicio LDAP para la autenticación y gestión de perfiles de los usuarios administrativos. De esta forma, el acceso a las funciones del cliente estará controlado mediante credenciales y perfiles.
+**LDAP:** Se utilizará un servicio LDAP para la autenticación y gestión de perfiles de los usuarios administrativos. De esta forma, el acceso a las funciones del cliente estará controlado mediante credenciales y perfiles.
 
 # <a id="SR"> 3. Entidades participantes </a>
 
+| **Entidad** | **Función** |
+|--------------|----------------|
+| **Nodo** | Dispositivo monitoreado. Envía información de estado y eventos al servidor. |
+| **Servidor central** | Recibe, valida y mantiene la información de los nodos; atiende consultas de los clientes. |
+| **Cliente administrativo** | Permite a usuarios autenticados consultar y visualizar la información. |
+
+Adicionalmente, se deben implementar protocolos "terceros" para implementación de funcionalidades como: solución de nombres evitando direcciones IP quemadas (DNS), sistema de autenticación de usuarios (LDAP)
 
 # <a id="Protocolo"> 4. Protocolo de aplicación - NetMonitor Protocol </a>
 
