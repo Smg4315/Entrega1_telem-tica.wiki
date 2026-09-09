@@ -106,6 +106,16 @@ Donde:
 
 # <a id="rules"> 5. Reglas básicas de comunicación </a>
 
+-	Un nodo debe registrarse antes de enviar información de estado o eventos.
+-	Cada nodo tendrá un identificador único.
+-	Cada mensaje tendrá un identificador para relacionar solicitudes y respuestas.
+-	El servidor validará el tipo, estructura y parámetros de los mensajes recibidos.
+-	Un nodo desconocido no podrá enviar información al sistema.
+-	Los clientes deberán autenticarse antes de realizar consultas.
+-	Los clientes no se comunicarán directamente con los nodos.
+-	El servidor mantendrá el estado actual y los datos históricos necesarios para las consultas.
+-	Las peticiones y respuestas relevantes serán registradas en el sistema de logs.
+-	Ante una desconexión o error de comunicación, la aplicación realizará un manejo controlado sin terminar todo el servicio.
 
 # <a id="ME"> 6. Máquinas de estados </a>
 
