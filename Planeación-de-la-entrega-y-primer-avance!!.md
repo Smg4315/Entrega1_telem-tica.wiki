@@ -98,11 +98,11 @@ Donde:
 
 | **Operación** | **Solicitud** | **Respuesta**
 |--------------|----------------|----------------|
-| **Registro** | REGISTER|001|NODE01 | ACK|001|REGISTER|NODE01 |
-| **Estado** | STATUS|002|NODE01|CPU=45|MEM=62|TEMP=38|BAT=87 | ACK|002|STATUS|NODE01 |
-| **Evento** | EVENT|003|NODE01|HIGH_TEMP|TEMP=92| ACK|003|EVENT|NODE01 |
-| **Consulta** | QUERY|101|NODE01|CURRENT | RESPONSE|101|NODE01|CURRENT|CPU=45|MEM=62|TEMP=38|BAT=87 |
-| **Error** | — | ERROR|101|UNKNOWN_NODE|NODE99 |
+| **Registro** | "REGISTER|001|NODE01" | "ACK|001|REGISTER|NODE01" |
+| **Estado** | "STATUS|002|NODE01|CPU=45|MEM=62|TEMP=38|BAT=87" | "ACK|002|STATUS|NODE01" |
+| **Evento** | "EVENT|003|NODE01|HIGH_TEMP|TEMP=92" | "ACK|003|EVENT|NODE01" |
+| **Consulta** | "QUERY|101|NODE01|CURRENT" | "RESPONSE|101|NODE01|CURRENT|CPU=45|MEM=62|TEMP=38|BAT=87" |
+| **Error** | — | "ERROR|101|UNKNOWN_NODE|NODE99" |
 
 # <a id="rules"> 5. Reglas básicas de comunicación </a>
 
