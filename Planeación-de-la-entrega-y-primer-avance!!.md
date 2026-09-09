@@ -98,8 +98,13 @@ Donde:
 
 **Ejemplos de sintaxis**
 
-**Registro:** REGISTER|001|NODE01 - **Respuesta:** ACK|001|REGISTER|NODE01
-**Estado:** STATUS|002|NODE01|CPU=45|MEM=62|TEMP=38|BAT=87 - **Respuesta:** ACK|002|STATUS|NODE01
+**Registro:** REGISTER|001|NODE01
+
+**Respuesta:** ACK|001|REGISTER|NODE01
+
+**Estado:** STATUS|002|NODE01|CPU=45|MEM=62|TEMP=38|BAT=87 
+
+**Respuesta:** ACK|002|STATUS|NODE01
 
 # <a id="rules"> 5. Reglas básicas de comunicación </a>
 
