@@ -75,24 +75,24 @@ uso de protocolos UDP y TCP (especificado posteriormente).
 **Especificación del servicio**
 Estas son las operaciones que ofrece **NetMonitor Protocol**:
 
--	Registro: El nodo solicita incorporarse al sistema mediante REGISTER y espera confirmación ACK. El servidor guarda su identificador y estado inicial.
--	Monitoreo: El nodo envía STATUS periódicamente; el servidor actualiza su estado y conserva los datos necesarios para el historial.
--	Eventos: El nodo utiliza EVENT para situaciones relevantes, como alta temperatura, batería baja o fallas.
--	Consulta: El cliente utiliza QUERY para solicitar el estado actual o historial al servidor y recibe RESPONSE.
--	Errores: El servidor utiliza ERROR cuando detecta mensajes o parámetros que no puede procesar.
+-	**Registro:** El nodo solicita incorporarse al sistema mediante REGISTER y espera confirmación ACK. El servidor guarda su identificador y estado inicial.
+-	**Monitoreo:** El nodo envía STATUS periódicamente; el servidor actualiza su estado y conserva los datos necesarios para el historial.
+-	**Eventos:** El nodo utiliza EVENT para situaciones relevantes, como alta temperatura, batería baja o fallas.
+-	**Consulta:** El cliente utiliza QUERY para solicitar el estado actual o historial al servidor y recibe RESPONSE.
+-	**Errores:** El servidor utiliza ERROR cuando detecta mensajes o parámetros que no puede procesar.
 
 ## <a id="sintaxis"> 4.2. Sintaxis preliminar propuesta </a>
 
 Inicialmente se propone utilizar mensajes de texto con campos separados por el carácter **|**. La estructura general será:
 
-$TIPO | ID | NODE_ID | DATOS$
+                                               $TIPO | ID | NODE_ID | DATOS$
 
 Donde:
 
--	TIPO: Identifica la operación: REGISTER, STATUS, EVENT, ACK, QUERY, RESPONSE o ERROR.
--	ID: Identificador único del mensaje.
--	NODE_ID: Identificador del nodo involucrado.
--	DATOS: Información específica de la operación.
+-	**TIPO:** Identifica la operación: REGISTER, STATUS, EVENT, ACK, QUERY, RESPONSE o ERROR.
+-	**ID:** Identificador único del mensaje.
+-	**NODE_ID:** Identificador del nodo involucrado.
+-	**DATOS:** Información específica de la operación.
 
 
 # <a id="rules"> 5. Reglas básicas de comunicación </a>
