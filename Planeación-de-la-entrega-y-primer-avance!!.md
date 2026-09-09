@@ -119,9 +119,36 @@ Donde:
 
 # <a id="ME"> 6. Máquinas de estados </a>
 
+**Para los nodos en general:**
+
+<img width="426" height="364" alt="Screenshot 2026-09-09 at 10 38 44 AM" src="https://github.com/user-attachments/assets/0a2894ab-34b9-463e-bf8b-5a1a00ae74d9" />
+
+**Estados en esta maquina de estados: **
+
+-	**Inicial:** El nodo aún no está registrado.
+-	**Registrando:** Se envió la solicitud de registro y se espera respuesta.
+-	**Activo:** El nodo está registrado y puede enviar información.
+-	**Enviando:** Transmite métricas o eventos.
+-	**Desconectado:** Se detectó una pérdida de comunicación y se intentará recuperar la conexión.
+
+**Para los clientes administrativos:**
+
+<img width="165" height="421" alt="Screenshot 2026-09-09 at 10 41 05 AM" src="https://github.com/user-attachments/assets/94ed9bec-280c-461e-9aa1-b7b5a28c0bf0" />
+
+**Nota:** Si las credenciales son incorrectas, el cliente no tendrá acceso a las funciones de consulta.
 
 # <a id="UDP"> 7. Análisis preliminar sobre el uso de TCP y UDP </a>
 
+Proponemos utilizar ambos protocolos de transporte según el tipo de información que se este transportando:
 
+| **Mensaje** | **Transporte** | **Justificación preliminar**
+|--------------|----------------|----------------|
+| **REGISTER** | TCP | El registro debe llegar correctamente y en orden. |
+| **STATUS** | UDP | Es periódico; una pérdida ocasional puede tolerarse porque llegará una nueva actualización. |
+| **EVENT** | TCP | Representa información importante que no se debería perder. |
+| **QUERY** | TCP | El cliente necesita recibir una respuesta confiable. |
+| **RESPONSE** | TCP | La respuesta debe recibirse completa y correctamente. |
+| **ACK** | Según el transporte | Confirma mensajes cuando sea necesario. |
+| **ERROR** | TCP | Se requiere entregar correctamente la información del error. |
 
 
